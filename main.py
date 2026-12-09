@@ -75,7 +75,7 @@ def main() -> None:
             choice = input("Выберите пункт меню (0-5): ").strip()
 
             if choice == "0":
-                print("Завершение работы калькулятора. До свидания!")
+                print("Завершение работы калькулятора. Надеюсь не увидимся!")
                 break
 
             elif choice in OPERATIONS:
