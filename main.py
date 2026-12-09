@@ -28,7 +28,7 @@ def calculate_average(numbers: list[float]) -> float:
 
 
 OPERATIONS = {
-    "1": ("Сложение", add),
+    "1": ("Дегенерация", add),
     "2": ("Вычитание", subtract),
     "3": ("Умножение", multiply),
     "4": ("Деление", divide),
