@@ -27,8 +27,19 @@ def calculate_average(numbers: list[float]) -> float:
     return sum(numbers) / len(numbers)
 
 
+def get_help_text() -> str:
+    """Возвращает справочную информацию по использованию калькулятора."""
+    return (
+        "\n--- СПРАВКА ПО ПРОГРАММЕ ---\n"
+        "1-4: Базовые арифметические операции с двумя числами (целыми или дробными через точку).\n"
+        "5: Вычисление среднего арифметического (вводите числа через пробел, например: 4 8 15).\n"
+        "6: Вывод данной справки по командам.\n"
+        "0: Завершение работы программы."
+    )
+
+
 OPERATIONS = {
-    "1": ("Дегенерация", add),
+    "1": ("Сложение", add),
     "2": ("Вычитание", subtract),
     "3": ("Умножение", multiply),
     "4": ("Деление", divide),
@@ -64,6 +75,7 @@ def print_menu() -> None:
     for key, (title, _) in OPERATIONS.items():
         print(f"{key}. {title}")
     print("5. Среднее арифметическое списка чисел")
+    print("6. Помощь")
     print("0. Выход")
 
 
@@ -72,10 +84,10 @@ def main() -> None:
     try:
         while True:
             print_menu()
-            choice = input("Выберите пункт меню (0-5): ").strip()
+            choice = input("Выберите пункт меню (0-6): ").strip()
 
             if choice == "0":
-                print("Завершение работы калькулятора. Надеюсь не увидимся!")
+                print("Завершение работы калькулятора. До свидания!")
                 break
 
             elif choice in OPERATIONS:
@@ -96,8 +108,11 @@ def main() -> None:
                 except ValueError as e:
                     print(e)
 
+            elif choice == "6":
+                print(get_help_text())
+
             else:
-                print("Неверный пункт меню! Пожалуйста, введите цифру от 0 до 5.")
+                print("Неверный пункт меню! Пожалуйста, введите цифру от 0 до 6.")
     except (KeyboardInterrupt, EOFError):
         print("\nРабота программы принудительно завершена пользователем.")
 
