@@ -91,7 +91,8 @@ def main() -> None:
                 break
 
             elif choice in OPERATIONS:
-                num1 = get_number("Введите первое число: ")
+                num1 = get_number("Ошибка ввода: необходимо ввести целое или дробное число (например, 10 или 3.5). Попробуйте снова.")
+
                 num2 = get_number("Введите второе число: ")
                 _, operation_func = OPERATIONS[choice]
                 try:
@@ -112,7 +113,7 @@ def main() -> None:
                 print(get_help_text())
 
             else:
-                print("Неверный пункт меню! Пожалуйста, введите цифру от 0 до 6.")
+                print("Ошибка: выбран несуществующий пункт меню. Пожалуйста, введите цифру от 0 до 6.")
     except (KeyboardInterrupt, EOFError):
         print("\nРабота программы принудительно завершена пользователем.")
 
