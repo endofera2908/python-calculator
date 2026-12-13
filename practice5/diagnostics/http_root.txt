@@ -1,0 +1,42 @@
+﻿HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.14.10
+Date: Sun, 13 Dec 2026 08:22:44 GMT
+Content-type: text/html
+Content-Length: 1601
+Last-Modified: Sun, 13 Dec 2026 08:11:49 GMT
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Python Calculator тАФ ╨Ф╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨░</title>
+</head>
+<body>
+    <h1 id="project-title">╨Ъ╨╛╨╜╤Б╨╛╨╗╤М╨╜╤Л╨╣ ╨║╨░╨╗╤М╨║╤Г╨╗╤П╤В╨╛╤А ╨╜╨░ Python</h1>
+    <p>╨г╤З╨╡╨▒╨╜╤Л╨╣ ╨┐╤А╨╛╨╡╨║╤В ╨┤╨╗╤П ╨▓╤Л╨┐╨╛╨╗╨╜╨╡╨╜╨╕╤П ╨▒╨░╨╖╨╛╨▓╤Л╤Е ╨░╤А╨╕╤Д╨╝╨╡╤В╨╕╤З╨╡╤Б╨║╨╕╤Е ╨╛╨┐╨╡╤А╨░╤Ж╨╕╨╣ ╨╕ ╨┐╨╛╨┤╤Б╤З╨╡╤В╨░ ╤Б╤А╨╡╨┤╨╜╨╡╨│╨╛ ╨░╤А╨╕╤Д╨╝╨╡╤В╨╕╤З╨╡╤Б╨║╨╛╨│╨╛.</p>
+    <ul>
+        <li>╨б╨╗╨╛╨╢╨╡╨╜╨╕╨╡, ╨▓╤Л╤З╨╕╤В╨░╨╜╨╕╨╡, ╤Г╨╝╨╜╨╛╨╢╨╡╨╜╨╕╨╡, ╨┤╨╡╨╗╨╡╨╜╨╕╨╡</li>
+        <li>╨Т╤Л╤З╨╕╤Б╨╗╨╡╨╜╨╕╨╡ ╤Б╤А╨╡╨┤╨╜╨╡╨│╨╛ ╨░╤А╨╕╤Д╨╝╨╡╤В╨╕╤З╨╡╤Б╨║╨╛╨│╨╛ ╤Б╨┐╨╕╤Б╨║╨░ ╤З╨╕╤Б╨╡╨╗</li>
+        <li>╨Т╤Б╤В╤А╨╛╨╡╨╜╨╜╨░╤П ╤Б╨┐╤А╨░╨▓╨║╨░ ╨╕ ╨╖╨░╤Й╨╕╤В╨░ ╨╛╤В ╨┤╨╡╨╗╨╡╨╜╨╕╤П ╨╜╨░ ╨╜╨╛╨╗╤М</li>
+    </ul>
+
+    <button id="check-btn" onclick="checkConnection()">╨Я╤А╨╛╨▓╨╡╤А╨╕╤В╤М ╤Б╨╛╨╡╨┤╨╕╨╜╨╡╨╜╨╕╨╡</button>
+    <pre id="output" style="margin-top: 15px; background: #f4f4f4; padding: 10px;"></pre>
+
+    <script>
+        async function checkConnection() {
+            const output = document.getElementById('output');
+            try {
+                const response = await fetch('data.json');
+                if (!response.ok) {
+                    throw new Error(`HTTP ╨╛╤И╨╕╨▒╨║╨░: ${response.status}`);
+                }
+                const data = await response.json();
+                output.textContent = JSON.stringify(data, null, 2);
+            } catch (error) {
+                output.textContent = '╨Ю╤И╨╕╨▒╨║╨░ ╨╖╨░╨┐╤А╨╛╤Б╨░: ' + error.message;
+            }
+        }
+    </script>
+</body>
+</html>

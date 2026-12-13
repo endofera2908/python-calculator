@@ -1,9 +1,8 @@
-﻿__pycache__/
-*.pyc
+﻿.env
+.env.*
+!.env.example
+__pycache__/
 .venv/
-.env
-
-.idea/
-*.txt
-
+*.pyc
+*.log
 *.zip

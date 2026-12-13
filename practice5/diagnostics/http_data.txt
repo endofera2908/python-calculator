@@ -1,0 +1,11 @@
+﻿HTTP/1.0 200 OK
+Server: SimpleHTTP/0.6 Python/3.14.10
+Date: Sun, 13 Dec 2026 08:22:44 GMT
+Content-type: application/json
+Content-Length: 90
+Last-Modified: Sun, 13 Dec 2026 08:11:22 GMT
+
+{
+  "status": "ok",
+  "message": "╨г╤З╨╡╨▒╨╜╨░╤П ╤Б╤В╤А╨░╨╜╨╕╤Ж╨░ ╤А╨░╨▒╨╛╤В╨░╨╡╤В"
+}

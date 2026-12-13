@@ -1,0 +1,12 @@
+﻿HTTP/1.1 200 OK
+Date: Sun, 13 Dec 2026 08:04:01 GMT
+Content-Type: text/html; charset=utf-8
+Connection: keep-alive
+Server: cloudflare
+last-modified: Thu, 10 Dec 2026 21:00:20 GMT
+allow: GET, HEAD
+Accept-Ranges: bytes
+Age: 2381
+cf-cache-status: HIT
+CF-RAY: a69374a4c84ae953-DME
+
