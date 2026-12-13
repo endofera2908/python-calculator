@@ -1,0 +1,11 @@
+﻿
+
+ComputerName     : example.com
+RemoteAddress    : 8.47.69.0
+RemotePort       : 443
+InterfaceAlias   : Сетевой мост
+SourceAddress    : 192.168.0.11
+TcpTestSucceeded : True
+
+
+
