@@ -1,0 +1,10 @@
+name: Python Calculator
+version: "1.3.0"
+developer: Student
+features:
+  - addition
+  - subtraction
+  - multiplication
+  - division
+  - average
+debug: false

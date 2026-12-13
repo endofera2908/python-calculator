@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <name>Python Calculator</name>
+  <version>1.3.0</version>
+  <developer>Student</developer>
+  <features>
+    <feature>addition</feature>
+    <feature>subtraction</feature>
+    <feature>multiplication</feature>
+    <feature>division</feature>
+    <feature>average</feature>
+  </features>
+  <debug>false</debug>
+</project>

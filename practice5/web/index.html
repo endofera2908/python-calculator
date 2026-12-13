@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Python Calculator — Диагностика</title>
+</head>
+<body>
+    <h1 id="project-title">Консольный калькулятор на Python</h1>
+    <p>Учебный проект для выполнения базовых арифметических операций и подсчета среднего арифметического.</p>
+    <ul>
+        <li>Сложение, вычитание, умножение, деление</li>
+        <li>Вычисление среднего арифметического списка чисел</li>
+        <li>Встроенная справка и защита от деления на ноль</li>
+    </ul>
+
+    <button id="check-btn" onclick="checkConnection()">Проверить соединение</button>
+    <pre id="output" style="margin-top: 15px; background: #f4f4f4; padding: 10px;"></pre>
+
+    <script>
+        async function checkConnection() {
+            const output = document.getElementById('output');
+            try {
+                const response = await fetch('data.json');
+                if (!response.ok) {
+                    throw new Error(`HTTP ошибка: ${response.status}`);
+                }
+                const data = await response.json();
+                output.textContent = JSON.stringify(data, null, 2);
+            } catch (error) {
+                output.textContent = 'Ошибка запроса: ' + error.message;
+            }
+        }
+    </script>
+</body>
+</html>
