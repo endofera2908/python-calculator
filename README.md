@@ -22,3 +22,11 @@
 1. Клонируйте репозиторий на локальный компьютер:
    ```bash
    git clone <URL_ВАШЕГО_РЕПОЗИТОРИЯ>
+## Дополнительная документация
+* [Инструкция по установке](docs/INSTALL.md)
+* [Руководство пользователя](docs/USER_GUIDE.md)
+* [Инструкция по тестированию](docs/TESTING.md)
+* [Часто задаваемые вопросы (FAQ)](docs/FAQ.md)
+* [Примеры разметки Markdown](docs/MARKDOWN_EXAMPLES.md)
+* [История изменений](CHANGELOG.md)
+* [Веб-версия документации (GitHub Pages)](https://endofera2908.github.io/python-calculator/)
